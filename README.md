@@ -127,9 +127,9 @@ Team Members
 
 | Name | Primary Responsibilities |
 |---|---|
-| [Sufia Khan] | [e.g. Backend API, Frontend UI] |
-| [Sydney Fronheiser] | [e.g. Data pipeline, Scraping scripts] |
-| [Jenna Iervolino] | [e.g. Scraping scripts, Backend API] |
+| [Sufia Khan] | [Backend API, Frontend UI] |
+| [Sydney Fronheiser] | [Data pipeline, Scraping scripts] |
+| [Jenna Iervolino] | [Scraping scripts, Backend API] |
 
 AI Disclosure & Tools Used
 --------------------------
