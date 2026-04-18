@@ -90,21 +90,20 @@ Current Status (Lab 2 Prototype)
     
 *   **Stubbed/Scoped:** The /ingest route currently only triggers the Admin Directory scraping script. This is scoped down for the MVP to safely demonstrate the pipeline hook without overwhelming the server.
     
-*   **Planned:** Full scheduled CRON jobs for high-volatility data ingestion (dining menus).
-
+*   **Planned:** Full scheduled CRON jobs for high-volatility data ingestion.
+  
 Frontend Status (Lab 2 Prototype)
 ---------------------------------
 
 * **Implemented chat interface:** The frontend now provides a functional student chat UI in `client/src/app/app.component.*`, connected to the backend chat endpoint.
 * **Source attribution and trust signals:** Assistant responses render source links and confidence badges (`high`/`medium`/`low`/`none`) in the UI.
-* **Conversation continuity:** The frontend consumes backend `conversation_id` values to preserve multi-turn context.
 * **Environment-based API config:** API base URLs are externalized in `client/src/environments/environment.ts` and `environment.development.ts`.
     
 
 AI Integration Summary
 ----------------------
 
-We opted for a multi-index RAG architecture utilizing metadata pre-filtering. Based on the user's query, we categorize the domain (Dining, Library, IT, Events, Rec/Pool, and Admin) to isolate the vector search, ensuring higher relevance. For Lab 2 prototype reliability, retrieval is currently tuned to a `0.55` cosine similarity threshold (documented deviation from the original `0.70` plan). If no chunks meet this threshold, the AI is bypassed entirely, and a standard `RETRIEVAL_FAILED` error is returned to prevent hallucination.
+We opted for a multi-index RAG architecture utilizing metadata pre-filtering. Based on the user's query, we categorize the domain (Library, IT, Events, Rec/Pool, and Admin) to isolate the vector search, ensuring higher relevance. For Lab 2 prototype reliability, retrieval is currently tuned to a `0.55` cosine similarity threshold (documented deviation from the original `0.70` plan). If no chunks meet this threshold, the AI is bypassed entirely, and a standard `RETRIEVAL_FAILED` error is returned to prevent hallucination.
 
 Lab 2 Prototype Deviations & Architectural Notes
 ------------------------------------------------
